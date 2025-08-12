@@ -3,7 +3,7 @@
 
 <!-- About Me -->
 ## 🐧 About Me
-Hey there! I'm **smol-penguin** — a curious developer who loves building cool things, learning new technologies,  
+Hey there! I'm **smol-penguin** : a curious developer who loves building cool things, learning new technologies,  
 and occasionally sliding on ice (metaphorically… usually).  
 
 - 💻 I work with **JavaScript, Python, and C++**
@@ -22,10 +22,10 @@ and occasionally sliding on ice (metaphorically… usually).
 ---
 
 ## 📈 GitHub Stats
-<p>
+<div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=smol-penguin&show_icons=true&theme=tokyonight" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smol-penguin&layout=compact&theme=tokyonight" />
-</p>
+</div>
 
 ---
 
